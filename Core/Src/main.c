@@ -115,6 +115,7 @@ uint8_t ys1 = 195;
 uint8_t sw1 = 25;
 uint8_t sh1 = 6;
 
+//Documentación de GitHub creada
 /* USER CODE END PV */
 
 /* Private function prototypes -----------------------------------------------*/
