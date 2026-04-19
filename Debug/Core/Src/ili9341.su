@@ -1,0 +1,15 @@
+../Core/Src/ili9341.c:39:10:getPixel	24	static
+../Core/Src/ili9341.c:43:6:BorrarSprite	48	static
+../Core/Src/ili9341.c:60:6:LCD_Init	8	static
+../Core/Src/ili9341.c:166:6:LCD_CMD	16	static
+../Core/Src/ili9341.c:184:6:LCD_DATA	16	static
+../Core/Src/ili9341.c:193:6:SetWindows	24	static
+../Core/Src/ili9341.c:210:6:LCD_Clear	24	static
+../Core/Src/ili9341.c:230:6:H_line	32	static
+../Core/Src/ili9341.c:250:6:V_line	32	static
+../Core/Src/ili9341.c:271:6:Rect	24	static
+../Core/Src/ili9341.c:281:6:FillRect	40	static
+../Core/Src/ili9341.c:306:6:LCD_Print	104	dynamic
+../Core/Src/ili9341.c:371:6:LCD_Bitmap	40	static
+../Core/Src/ili9341.c:394:6:LCD_BitmapTransparent	40	static
+../Core/Src/ili9341.c:417:6:LCD_Sprite	64	static
